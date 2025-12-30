@@ -1,3 +1,11 @@
+if _G.ServerDataLoaded then
+    print("⚠️ ServerData already loaded, skipping duplicate initialization")
+    return
+end
+_G.ServerDataLoaded = true
+
+
+
 local currentLoopId = 0
 local TitleManager = require(game.ServerScriptService.Modules.TitleManager)
 local Value = true
